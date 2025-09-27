@@ -1,0 +1,11 @@
+name = "sui-escrow"
+version = "0.1.0"
+authors = ["Your Name <you@example.com>"]
+description = "A Sui escrow contract with hashlock and timelock functionality."
+license = "MIT"
+
+[dependencies]
+move-stdlib = { git = "https://github.com/move-language/move.git", tag = "v1.0.0" }
+
+[package]
+publish = false
